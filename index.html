@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DomSniper Workstation</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand__logo">DS</span>
+          <div>
+            <h1>DomSniper</h1>
+            <p>AI Workstation</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <a class="nav__item active" href="#dashboard">لوحة التحكم</a>
+          <a class="nav__item" href="#hunter">القناص المحترف</a>
+          <a class="nav__item" href="#assistant">المساعد الذكي</a>
+          <a class="nav__item" href="#portfolio">المحفظة</a>
+          <a class="nav__item" href="#trends">التريندات</a>
+          <a class="nav__item" href="#mixer">الخلاط</a>
+          <a class="nav__item" href="#tools">أدوات</a>
+          <a class="nav__item" href="#settings">الإعدادات</a>
+        </nav>
+        <div class="credits">
+          <p>مؤشر الرصيد</p>
+          <strong>1,240 نقطة</strong>
+          <div class="credits__bar">
+            <span></span>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="ticker" aria-label="أخبار السوق">
+          <div class="ticker__label">أخبار مباشرة</div>
+          <div class="ticker__track">
+            <div class="ticker__content">
+              <span>🚀 بيع aiport.io بسعر 18,500$ على Sedo</span>
+              <span>📊 ارتفاع الطلب على نطاقات .ai بنسبة 32% هذا الشهر</span>
+              <span>🔥 مجال greencarbon.com يُباع بـ 24,000$</span>
+              <span>⚡ نتائج سريعة: 72 دومين متاح اليوم في قطاع الصحة الرقمية</span>
+              <span>🧠 تقرير: أعلى عائد استثماري في نطاقات SaaS القصيرة</span>
+            </div>
+          </div>
+        </header>
+
+        <section id="dashboard" class="section">
+          <div class="section__header">
+            <div>
+              <h2>رادار السوق</h2>
+              <p>ملخص مباشر لأداء محفظتك وتحركات السوق</p>
+            </div>
+            <button class="button primary">تقرير أسبوعي</button>
+          </div>
+          <div class="stats">
+            <div class="card stat">
+              <p>الدومينات المحفوظة</p>
+              <h3>128</h3>
+              <span class="stat__trend positive">+14 هذا الأسبوع</span>
+            </div>
+            <div class="card stat">
+              <p>القيمة التقديرية للمحفظة</p>
+              <h3>$248,900</h3>
+              <span class="stat__trend positive">+9.4% شهرياً</span>
+            </div>
+            <div class="card stat">
+              <p>الرصيد المتبقي</p>
+              <h3>1,240 نقطة</h3>
+              <span class="stat__trend negative">-6% اليوم</span>
+            </div>
+          </div>
+          <div class="card chart">
+            <div class="chart__header">
+              <h3>StatsChart</h3>
+              <div class="chip">آخر 6 أشهر</div>
+            </div>
+            <div class="chart__canvas">
+              <div class="chart__line"></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="hunter" class="section">
+          <div class="section__header">
+            <div>
+              <h2>القناص المحترف</h2>
+              <p>بحث متقدم مع تحليل فوري ودعم AI متعدد</p>
+            </div>
+            <div class="toggle">
+              <button class="button ghost active">Manual</button>
+              <button class="button ghost">Fast Flip</button>
+              <button class="button ghost">AI Discovery</button>
+            </div>
+          </div>
+
+          <div class="card search">
+            <div class="search__grid">
+              <div>
+                <label>الكلمة المفتاحية</label>
+                <input type="text" placeholder="اكتب مجالاً أو نيتشاً" />
+              </div>
+              <div>
+                <label>أقصى سعر</label>
+                <input type="number" value="50" />
+              </div>
+              <div>
+                <label>أقل DA</label>
+                <input type="number" value="20" />
+              </div>
+              <div>
+                <label>الامتدادات</label>
+                <input type="text" value=".com, .ai, .io" />
+              </div>
+              <button class="button primary">بدء الصيد</button>
+            </div>
+          </div>
+
+          <div class="domain-grid">
+            <article class="card domain">
+              <header>
+                <div>
+                  <h3>neurovault.ai</h3>
+                  <p>عمر الدومين: 2 سنوات · Sedo · مزاد</p>
+                </div>
+                <span class="badge">$12</span>
+              </header>
+              <div class="domain__meta">
+                <div>
+                  <span>Brandability</span>
+                  <strong>8.4/10</strong>
+                </div>
+                <div>
+                  <span>SEO قوة</span>
+                  <strong>DA 28</strong>
+                </div>
+                <div>
+                  <span>Estimated Value</span>
+                  <strong>$4,900</strong>
+                </div>
+              </div>
+              <div class="domain__actions">
+                <button class="button ghost">حفظ</button>
+                <button class="button ghost">شراء</button>
+                <button class="button primary">تحليل ذكي</button>
+              </div>
+              <div class="analysis">
+                <div class="analysis__gauge">
+                  <span>Brand Gauge</span>
+                  <strong>9/10</strong>
+                </div>
+                <div class="analysis__verdict buy">BUY</div>
+                <p>
+                  اسم قصير ومرتبط بقوة بالذكاء الاصطناعي، مع قابلية تسويق ممتازة لشركات
+                  الأمن السيبراني.
+                </p>
+                <div class="analysis__grid">
+                  <div>
+                    <span>العائد المتوقع</span>
+                    <strong>+390%</strong>
+                  </div>
+                  <div>
+                    <span>مشتري محتمل</span>
+                    <strong>Fintech / Cyber AI</strong>
+                  </div>
+                  <div>
+                    <span>SEO Keywords</span>
+                    <strong>neural vault, ai security</strong>
+                  </div>
+                </div>
+                <button class="button ghost">توليد قالب المراسلة</button>
+              </div>
+            </article>
+
+            <article class="card domain">
+              <header>
+                <div>
+                  <h3>swiftroster.com</h3>
+                  <p>عمر الدومين: 5 سنوات · GoDaddy · منتهي</p>
+                </div>
+                <span class="badge">$38</span>
+              </header>
+              <div class="domain__meta">
+                <div>
+                  <span>Brandability</span>
+                  <strong>7.6/10</strong>
+                </div>
+                <div>
+                  <span>SEO قوة</span>
+                  <strong>DA 32</strong>
+                </div>
+                <div>
+                  <span>Estimated Value</span>
+                  <strong>$3,200</strong>
+                </div>
+              </div>
+              <div class="domain__actions">
+                <button class="button ghost">حفظ</button>
+                <button class="button ghost">شراء</button>
+                <button class="button primary">تحليل ذكي</button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="assistant" class="section">
+          <div class="section__header">
+            <div>
+              <h2>المساعد الذكي</h2>
+              <p>دردشة احترافية تتبع السياق والأسئلة المفتوحة</p>
+            </div>
+            <button class="button ghost">تصدير المحادثة</button>
+          </div>
+          <div class="card chat">
+            <div class="chat__message">
+              <span>المستخدم</span>
+              <p>ما هي اتجاهات الدومينات في السعودية لعام 2025؟</p>
+            </div>
+            <div class="chat__message ai">
+              <span>DomSniper AI</span>
+              <p>
+                أكثر المجالات الواعدة: الصحة الرقمية، حلول الحج والعمرة الذكية، والذكاء
+                الاصطناعي في الخدمات الحكومية.
+              </p>
+            </div>
+            <div class="chat__input">
+              <input type="text" placeholder="اكتب سؤالك هنا..." />
+              <button class="button primary">إرسال</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="portfolio" class="section">
+          <div class="section__header">
+            <div>
+              <h2>المحفظة</h2>
+              <p>إدارة الدومينات التي تم حفظها مع تحليل سريع</p>
+            </div>
+            <button class="button ghost">استيراد قائمة</button>
+          </div>
+          <div class="portfolio">
+            <div class="card portfolio__item">
+              <h3>genomicslab.ai</h3>
+              <p>قيمة تقديرية: $6,800 · حالة: HOLD</p>
+              <button class="button ghost">توليد قالب المراسلة</button>
+            </div>
+            <div class="card portfolio__item">
+              <h3>cleansupply.io</h3>
+              <p>قيمة تقديرية: $4,200 · حالة: BUY</p>
+              <button class="button ghost">توليد قالب المراسلة</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="trends" class="section">
+          <div class="section__header">
+            <div>
+              <h2>التريندات</h2>
+              <p>مجالات صاعدة لعام 2025 مع الكلمات المفتاحية المقترحة</p>
+            </div>
+            <button class="button ghost">تحديث البيانات</button>
+          </div>
+          <div class="trend-grid">
+            <div class="card trend">
+              <h3>Generative AI</h3>
+              <p>نمو متوقع: 58%</p>
+              <div class="trend__tags">
+                <span>#LLM</span>
+                <span>#AIStudio</span>
+                <span>#PromptOps</span>
+              </div>
+            </div>
+            <div class="card trend">
+              <h3>Sustainability</h3>
+              <p>نمو متوقع: 41%</p>
+              <div class="trend__tags">
+                <span>#GreenTech</span>
+                <span>#Carbon</span>
+                <span>#Circular</span>
+              </div>
+            </div>
+            <div class="card trend">
+              <h3>Web3 Tools</h3>
+              <p>نمو متوقع: 33%</p>
+              <div class="trend__tags">
+                <span>#Wallet</span>
+                <span>#Token</span>
+                <span>#Security</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="mixer" class="section">
+          <div class="section__header">
+            <div>
+              <h2>الخلاط الذكي</h2>
+              <p>ادمج القوائم لتوليد أسماء جديدة بسرعة</p>
+            </div>
+            <button class="button primary">تشغيل الخلاط</button>
+          </div>
+          <div class="card mixer">
+            <div>
+              <label>Prefixes</label>
+              <textarea rows="3">neo, smart, cloud</textarea>
+            </div>
+            <div>
+              <label>Suffixes</label>
+              <textarea rows="3">lab, vault, hub</textarea>
+            </div>
+            <div class="mixer__presets">
+              <span class="chip">Tech</span>
+              <span class="chip">Crypto</span>
+              <span class="chip">Business</span>
+            </div>
+            <div class="mixer__results">
+              <span>neo-lab.com</span>
+              <span>smart-vault.ai</span>
+              <span>cloud-hub.io</span>
+              <span>neo-hub.com</span>
+            </div>
+          </div>
+        </section>
+
+        <section id="tools" class="section">
+          <div class="section__header">
+            <div>
+              <h2>أدوات الدومينات</h2>
+              <p>مولد الأخطاء ومنظف القوائم في مكان واحد</p>
+            </div>
+          </div>
+          <div class="tools">
+            <div class="card tool">
+              <h3>مولد الأخطاء (Typos)</h3>
+              <p>أدخل دوميناً لتوليد أخطاء شائعة</p>
+              <input type="text" value="domsniper.com" />
+              <button class="button ghost">توليد</button>
+            </div>
+            <div class="card tool">
+              <h3>منظف القوائم</h3>
+              <p>الصق قائمة روابط أو نصوص وسيتم تنظيفها</p>
+              <textarea rows="3">https://example.com, domsniper.ai, test site</textarea>
+              <button class="button ghost">تنظيف</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="settings" class="section">
+          <div class="section__header">
+            <div>
+              <h2>الإعدادات</h2>
+              <p>تحكم في مزود الذكاء الاصطناعي ومفاتيح API</p>
+            </div>
+            <button class="button ghost">حفظ التغييرات</button>
+          </div>
+          <div class="card settings">
+            <div class="settings__providers">
+              <label class="radio">
+                <input type="radio" name="provider" checked />
+                <span>Google Gemini (افتراضي)</span>
+              </label>
+              <label class="radio">
+                <input type="radio" name="provider" />
+                <span>OpenAI GPT-4o</span>
+              </label>
+              <label class="radio">
+                <input type="radio" name="provider" />
+                <span>OpenRouter (Claude)</span>
+              </label>
+              <label class="radio">
+                <input type="radio" name="provider" />
+                <span>Ollama محلي</span>
+              </label>
+              <label class="radio">
+                <input type="radio" name="provider" />
+                <span>G4F GPT4Free</span>
+              </label>
+            </div>
+            <div class="settings__keys">
+              <div>
+                <label>API Key</label>
+                <input type="password" value="************************" />
+              </div>
+              <div>
+                <label>Server URL</label>
+                <input type="text" value="https://api.provider.com" />
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
